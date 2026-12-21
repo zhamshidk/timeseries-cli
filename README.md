@@ -41,7 +41,7 @@ timeseries-cli/
 Клонировать репозиторий:
 
 ```
-git clone (ссылка)
+git clone https://github.com/zhamshidk/timeseries-cli
 cd timeseries-cli
 ```
 
@@ -141,3 +141,13 @@ python -m cProfile -s cumulative main.py --input data/timeseries.json --mode sta
 Программа записывает сообщения в файл `timeseries.log` и выводит их в консоль.
 
 Поддерживаются уровни DEBUG, INFO, WARNING и ERROR. Подробность вывода в консоль можно включить параметром `--verbose`.
+
+## Коды завершения
+
+Программа возвращает следующие коды:
+
+| Код | Значение |
+|---|---|
+| 0 | Успешное выполнение |
+| 1 | Ошибка обработки данных |
+| 2 | Ошибка входных параметров или файла |
