@@ -1,0 +1,21 @@
+# Результаты работы программы
+output.json
+timeseries.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Виртуальное окружение
+.venv/
+
+# Файлы IDE
+.vscode/
+.idea/
