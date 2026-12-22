@@ -4,6 +4,7 @@ from datetime import date
 import argparse
 import json
 import sys
+import math
 from pathlib import Path
 
 from src.timeseries.analyzers import (
@@ -77,6 +78,9 @@ def main():
     )
 
     args = parser.parse_args()
+
+    if args.min_value is not None and not math.isfinite(args.min_value):
+        parser.error("--min-value должен быть конечным числом")
 
     if args.window <= 0:
         parser.error("--window должен быть положительным числом")
