@@ -30,19 +30,19 @@ def main():
     )
 
     parser.add_argument(
-        "--input",
+        "-i", "--input",
         required=True,
         help="Путь к входному JSON или CSV файлу"
     )
 
     parser.add_argument(
-        "--output",
+        "-o", "--output",
         default="output.json",
         help="Путь для сохранения результата"
     )
 
     parser.add_argument(
-        "--mode",
+        "-m", "--mode",
         choices=["stats", "process"],
         default="stats",
         help="Режим работы программы"
@@ -72,7 +72,7 @@ def main():
     )
 
     parser.add_argument(
-        "--verbose",
+        "-v", "--verbose",
         action="store_true",
         help="Включить подробный вывод"
     )
